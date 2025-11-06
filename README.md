@@ -1,0 +1,14 @@
+# actividad2tema4
+12 actividades
+C:\Users\elizabeth tayahua\.vscode\extensions\tarea2tema4\AdivinarNumero.java
+C:\Users\elizabeth tayahua\.vscode\extensions\tarea2tema4\CalculadoraBasica.java
+C:\Users\elizabeth tayahua\.vscode\extensions\tarea2tema4\ContadorDigitos.java
+C:\Users\elizabeth tayahua\.vscode\extensions\tarea2tema4\ContarLetraA.java
+C:\Users\elizabeth tayahua\.vscode\extensions\tarea2tema4\ConteoNumeros.java
+C:\Users\elizabeth tayahua\.vscode\extensions\tarea2tema4\CuadradosDoWhile.java
+C:\Users\elizabeth tayahua\.vscode\extensions\tarea2tema4\Divisibles3y5.java
+C:\Users\elizabeth tayahua\.vscode\extensions\tarea2tema4\Factorial.java
+C:\Users\elizabeth tayahua\.vscode\extensions\tarea2tema4\ImparesDoWhile.java
+C:\Users\elizabeth tayahua\.vscode\extensions\tarea2tema4\MediaPositivos.java
+C:\Users\elizabeth tayahua\.vscode\extensions\tarea2tema4\SecuenciaAritmetica.java
+C:\Users\elizabeth tayahua\.vscode\extensions\tarea2tema4\VocalesConsonantes.java
